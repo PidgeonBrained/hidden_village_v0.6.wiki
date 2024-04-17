@@ -9,7 +9,7 @@ We only have search functionality implemented for levels. As the amount of game 
 ***
 ## Security
 
-# Handle PIN/Other Data in Database
+### Handle PIN/Other Data in Database
 
 ***
 ## Performance/Scaling Concerns
