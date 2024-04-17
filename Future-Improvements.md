@@ -1,6 +1,3 @@
-### Future Improvements
-
-***
 
 ## Database
 
@@ -11,6 +8,7 @@ We only have search functionality implemented for levels. As the amount of game 
 
 ***
 ## Security
+
 # Handle PIN/Other Data in Database
 
 ***
