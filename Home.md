@@ -1,7 +1,7 @@
 Welcome to the hidden_village_v0.5 wiki, a collection of information about The hidden village v0.5.
 
 ## Step-by-Step Guides
-* [Firebase configuration](https://github.com/JThoe26/hidden_village_v0.4/wiki/Firebase-Configuration)
+* [Firebase configuration](https://github.com/T0rt13/hidden_village_v0.5/wiki/Fire-Base-Configuration)
 * [Creating new users](https://github.com/JThoe26/hidden_village_v0.4/wiki/Creating-new-users)
 * [Exporting Data](https://github.com/JThoe26/hidden_village_v0.4/wiki/Exporting-Data)
 ## Previous Versions
