@@ -5,6 +5,12 @@ Implementing a script editor and seamlessly incorporating it into games marks th
 ## Gameplay Data Logging
 While the functionality for logging gameplay data exists, it remains untapped. Utilizing this feature is crucial for research and in such needs to be implemented.
 
+## Create a Game Options Module
+This functionality is still needed for the game editor.
+
+## Creating a User Settings Module
+This functionality is used at the main menu. These can be added to user's information in the database. For example each user can now have a settings dictionary.
+
 # Useful Features
 ## Database Enhancement
 ***
