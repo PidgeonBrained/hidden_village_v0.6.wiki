@@ -1,26 +1,26 @@
+# Essential Features Needed
+## Integration of Storyline Scripts into Games
+Implementing a script editor and seamlessly incorporating it into games marks the final step towards delivering a complete gaming experience.
 
-## Database
+## Gameplay Data Logging
+While the functionality for logging gameplay data exists, it remains untapped. Utilizing this feature is crucial for research and in such needs to be implemented.
+
+# Useful Features
+## Database Enhancement
+***
+Consider transitioning to a more robust database solution like Firestore to accommodate the growing complexity of required functions. Leveraging advanced features of Firestore will be advantageous as demands increase.
 
 ***
-## Search Functionality for Games
+## Game Search Functionality
 
-We only have search functionality implemented for levels. As the amount of game modules get implemented
-
-***
-## Security
-
-### Handle PIN/Other Data in Database
+While search functionality currently caters to levels, expanding it to encompass game modules is still needed. Additionally, optimizing search functionality warrants consideration, possibly necessitating an upgrade to the database system.
 
 ***
-## Performance/Scaling Concerns
+## Enhanced Security Measures
+
+Augmenting user roles with additional permissions provides granular control over feature accessibility. Furthermore, preventing users from altering their own roles enhances system integrity. This will fix users being locked out of the management system if all users are no longer admins.
 
 ***
-## Logging gameplay data
 
-***
-## User/Organization Management
-
-A User management module was built to satisfy the requirements of the project, however for a fully functioning game over many different organizations, we recommended a fully fleshed out module for user and organization management. Possibilities for improvement would be:
-* Full user role creation - Current roles are set and the play menu functionality is restricted for each one. Adding a way to customize and create roles would allow for better functionality
-* Organization management - A better management module for the entire organization would be useful, as we envision an application which allows teachers to add games and manage their own classroom and an admin module that allows the overall organization administrator to manage the classrooms.
-* Restriction of Games - The ability to restrict certain games to certain users, for example students only see games from their own teacher would be very useful.
+## Streamlined User Management
+Developing a dedicated module for streamlined admin creation within organizations enhances user experience. Additionally, centralizing control over all admin accounts facilitates efficient scalability of the program.
