@@ -2,7 +2,7 @@ Welcome to the hidden_village_v0.5 wiki, a collection of information about The h
 
 ## Step-by-Step Guides
 * [Firebase configuration](https://github.com/T0rt13/hidden_village_v0.5/wiki/Fire-Base-Configuration)
-* [Creating a Admin for a New Organization (Must Have to Create new Players)](https://github.com/T0rt13/hidden_village_v0.5/wiki/Creating-an-Admin-Account-For-An-Organization)
+* [Creating an Admin for a New Organization (Must Have to Create new Players)](https://github.com/T0rt13/hidden_village_v0.5/wiki/Creating-an-Admin-Account-For-An-Organization)
 * [Creating a new Player via Admin Module](https://github.com/T0rt13/hidden_village_v0.5/wiki/Creating-a-New-Player)
 * [Creating new users in Firebase (No Longer Allows Gameplay)](https://github.com/JThoe26/hidden_village_v0.4/wiki/Creating-new-users)
 * [Exporting Data](https://github.com/JThoe26/hidden_village_v0.4/wiki/Exporting-Data)
