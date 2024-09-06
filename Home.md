@@ -1,4 +1,4 @@
-Welcome to the hidden_village_v0.5 wiki, a collection of information about The hidden village v0.5.
+Welcome to the hidden_village_v0.6 wiki, a collection of information about The hidden village v0.6.
 
 ## Step-by-Step Guides
 * [Firebase configuration](https://github.com/PidgeonBrained/hidden_village_v0.6/wiki/Fire-Base-Configuration)
