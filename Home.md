@@ -13,6 +13,3 @@ Welcome to the hidden_village_v0.6 wiki, a collection of information about The h
 * THV-O v0.3: https://github.com/ctstewart/hidden_village
 * THV-O v0.4: https://github.com/JThoe26/hidden_village_v0.4
 * THV-O v0.5: https://github.com/T0rt13/hidden_village_v0.5
-
-## Future Improvements
-[Future Improvements](https://github.com/PidgeonBrained/hidden_village_v0.6/wiki/Future-Improvements)
